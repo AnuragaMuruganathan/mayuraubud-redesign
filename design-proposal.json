@@ -1,0 +1,57 @@
+{
+  "site": "mayuraubud",
+  "industry": "hotel",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": [
+      "#91 Art Nouveau"
+    ],
+    "layout": [
+      "#28 Bento Editorial",
+      "#63 Split-Screen Layout"
+    ],
+    "interaction": [
+      "#59 Kinetic Typography",
+      "#72 Scroll-Triggered Animation"
+    ]
+  },
+  "fonts": [
+    "Pinyon Script",
+    "Gilda Display"
+  ],
+  "palette": [
+    "#18362d",
+    "#b69a67",
+    "#f3efe6"
+  ],
+  "hero": "crossfading full-bleed slideshow with slow zoom, centred serif heading with gold script word, booking strip docked to the hero's bottom edge",
+  "sections": [
+    "slideshow hero + booking strip",
+    "sanctuary bento with peacock fan watermark",
+    "split room switcher with stretching photo tabs",
+    "three offer cards incl. full package image on blurred backdrop",
+    "two stacked expanding wellness bands",
+    "experience bento: tall feature + 4 photo cards",
+    "dining split with venue tiles",
+    "expanding gallery accordion",
+    "journal: intro + list beside feature photo",
+    "contact split with pool photo",
+    "compact footer"
+  ],
+  "motifs": [
+    "peacock tail-feather fan taken from the logo, drawn as a slow rotating watermark",
+    "feather-eye dot bullets"
+  ],
+  "components": [
+    "HeroSlides",
+    "BookingStrip",
+    "RoomTabs",
+    "WellnessBands",
+    "ExperienceBento",
+    "GalleryAccordion",
+    "FeatherFan",
+    "Pic (cover-aware sizes)"
+  ],
+  "header": "fixed, transparent over hero, forest green after scroll",
+  "footer": "single compact band on dark forest green"
+}

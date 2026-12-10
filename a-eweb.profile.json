@@ -1,0 +1,18 @@
+{
+  "site": "mayuraubud",
+  "originalUrl": "https://mayuraubud.com/",
+  "originalDomain": "mayuraubud.com",
+  "siteType": "single-page",
+  "industry": "hotel",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Pinyon Script (wordmark) + Gilda Display (RETREAT line)", "allowed": ["Pinyon Script", "Gilda Display"], "maxFamilies": 2 },
+  "colours": { "brand": ["#18362d", "#b69a67"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": { "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4, "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": [] },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": { "primary": "#11 Dark Luxury", "supporting": ["#91 Art Nouveau"], "layout": ["#28 Bento Editorial", "#67 Horizontal Scrolling"], "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"] },
+  "notes": ["User: spacing between sections/tiles max 5px", "No play/pause buttons, no slide numbers", "images unoptimized:true (no Vercel image quota)"]
+}
